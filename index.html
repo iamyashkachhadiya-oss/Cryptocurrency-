@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptocurrency Trading Bot - Professional Dashboard</title>
+    <meta name="description" content="Professional cryptocurrency trading bot with real-time dashboard, risk management, and paper trading mode">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+        }
+        .hero-section {
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #58a6ff, #3fb950);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: #8b949e;
+            margin-bottom: 40px;
+        }
+        .feature-card {
+            background: rgba(22, 27, 34, 0.8);
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 20px 0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(88, 166, 255, 0.2);
+        }
+        .feature-icon {
+            font-size: 3rem;
+            color: #58a6ff;
+            margin-bottom: 20px;
+        }
+        .btn-primary {
+            background: linear-gradient(45deg, #238636, #2ea043);
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(45deg, #2ea043, #3fb950);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(63, 185, 80, 0.3);
+        }
+        .btn-secondary {
+            background: rgba(88, 166, 255, 0.1);
+            border: 1px solid #58a6ff;
+            color: #58a6ff;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background: rgba(88, 166, 255, 0.2);
+            transform: translateY(-2px);
+        }
+        .tech-badge {
+            background: rgba(88, 166, 255, 0.1);
+            color: #58a6ff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            display: inline-block;
+        }
+        .demo-section {
+            background: rgba(22, 27, 34, 0.5);
+            border-radius: 12px;
+            padding: 40px;
+            margin: 40px 0;
+        }
+        .code-block {
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            font-family: 'Courier New', monospace;
+            color: #c9d1d9;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-dark bg-transparent">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1">
+                <i class="fas fa-robot"></i> Crypto Trading Bot
+            </span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">Cryptocurrency Trading Bot</h1>
+            <p class="hero-subtitle">Professional Automated Trading with Risk Management</p>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <a href="#demo" class="btn btn-primary me-3">
+                        <i class="fas fa-play"></i> Try Live Demo
+                    </a>
+                </div>
+                <div class="col-md-6">
+                    <a href="https://github.com/iamyashkachhadiya-oss/Cryptocurrency-" class="btn btn-secondary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="container my-5">
+        <h2 class="text-center mb-5">Features</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Risk Management</h4>
+                    <p>Built-in safety features with paper trading mode, position limits, and stop-loss protection.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>Technical Analysis</h4>
+                    <p>SMA Crossover strategy with RSI confirmation for intelligent trading decisions.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h4>Real-time Dashboard</h4>
+                    <p>Professional web interface with live price updates and portfolio tracking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="container my-5">
+        <h2 class="text-center mb-5">Technology Stack</h2>
+        <div class="text-center">
+            <span class="tech-badge">Python 3.9+</span>
+            <span class="tech-badge">CCXT</span>
+            <span class="tech-badge">Flask</span>
+            <span class="tech-badge">WebSocket</span>
+            <span class="tech-badge">Pandas</span>
+            <span class="tech-badge">Bootstrap 5</span>
+            <span class="tech-badge">Chart.js</span>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="container my-5">
+        <div class="demo-section">
+            <h2 class="text-center mb-4">Quick Start</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Clone Repository</h4>
+                    <div class="code-block">
+                        git clone https://github.com/iamyashkachhadiya-oss/Cryptocurrency-.git<br>
+                        cd Cryptocurrency-
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h4>Install Dependencies</h4>
+                    <div class="code-block">
+                        python3 -m venv venv<br>
+                        source venv/bin/activate<br>
+                        pip install -r requirements.txt
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <h4>Run Trading Bot</h4>
+                    <div class="code-block">
+                        python3 main.py
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h4>Launch Dashboard</h4>
+                    <div class="code-block">
+                        cd web<br>
+                        python3 simple_app.py
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <p><strong>Dashboard:</strong> http://localhost:5001</p>
+                <p><strong>Trading Bot:</strong> Paper trading mode enabled by default</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture -->
+    <section class="container my-5">
+        <h2 class="text-center mb-5">Project Architecture</h2>
+        <div class="row">
+            <div class="col-md-3">
+                <h5><i class="fas fa-cogs"></i> Engine</h5>
+                <ul>
+                    <li>Exchange Client (CCXT)</li>
+                    <li>Order Executor</li>
+                    <li>Risk Manager</li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5><i class="fas fa-chart-area"></i> Strategies</h5>
+                <ul>
+                    <li>SMA Crossover</li>
+                    <li>RSI Confirmation</li>
+                    <li>Signal Generation</li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5><i class="fas fa-tools"></i> Utils</h5>
+                <ul>
+                    <li>Logging System</li>
+                    <li>Risk Calculations</li>
+                    <li>Configuration</li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5><i class="fas fa-globe"></i> Web Interface</h5>
+                <ul>
+                    <li>Real-time Dashboard</li>
+                    <li>WebSocket Updates</li>
+                    <li>Trading Controls</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container-fluid bg-dark text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2026 Cryptocurrency Trading Bot. Built with ❤️ for automated trading.</p>
+            <p>
+                <a href="https://github.com/iamyashkachhadiya-oss/Cryptocurrency-" class="text-decoration-none">
+                    <i class="fab fa-github"></i> GitHub Repository
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

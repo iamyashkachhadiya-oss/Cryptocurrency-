@@ -1,0 +1,273 @@
+/* Dark theme dashboard styling */
+
+body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.card {
+    border: 1px solid #30363d;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-header {
+    background-color: #161b22;
+    border-bottom: 1px solid #30363d;
+}
+
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-success {
+    background-color: #238636;
+    border-color: #238636;
+}
+
+.btn-success:hover {
+    background-color: #2ea043;
+    border-color: #2ea043;
+}
+
+.btn-danger {
+    background-color: #da3633;
+    border-color: #da3633;
+}
+
+.btn-danger:hover {
+    background-color: #f85149;
+    border-color: #f85149;
+}
+
+.btn-warning {
+    background-color: #d29922;
+    border-color: #d29922;
+}
+
+.btn-warning:hover {
+    background-color: #f0883e;
+    border-color: #f0883e;
+}
+
+.badge {
+    font-size: 0.8em;
+}
+
+.text-success {
+    color: #3fb950 !important;
+}
+
+.text-danger {
+    color: #f85149 !important;
+}
+
+.text-warning {
+    color: #f0883e !important;
+}
+
+.text-info {
+    color: #58a6ff !important;
+}
+
+.text-secondary {
+    color: #8b949e !important;
+}
+
+.text-muted {
+    color: #8b949e !important;
+}
+
+.table-dark {
+    background-color: #0d1117;
+}
+
+.table-dark th,
+.table-dark td {
+    border-color: #30363d;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #161b22;
+}
+
+.form-control,
+.form-select {
+    background-color: #0d1117;
+    border-color: #30363d;
+    color: #c9d1d9;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #0d1117;
+    border-color: #58a6ff;
+    color: #c9d1d9;
+    box-shadow: 0 0 0 0.2rem rgba(88, 166, 255, 0.25);
+}
+
+/* Status indicators */
+.status-running {
+    color: #3fb950 !important;
+}
+
+.status-stopped {
+    color: #f85149 !important;
+}
+
+.status-connecting {
+    color: #f0883e !important;
+}
+
+/* Signal styling */
+.signal-buy {
+    background-color: rgba(63, 185, 80, 0.2);
+    border-left: 4px solid #3fb950;
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 4px;
+}
+
+.signal-sell {
+    background-color: rgba(248, 81, 73, 0.2);
+    border-left: 4px solid #f85149;
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 4px;
+}
+
+.signal-neutral {
+    background-color: rgba(139, 148, 158, 0.2);
+    border-left: 4px solid #8b949e;
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 4px;
+}
+
+/* Chart styling */
+#price-chart {
+    max-height: 300px;
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #30363d;
+    border-radius: 50%;
+    border-top-color: #58a6ff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding: 0 10px;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+    
+    h4 {
+        font-size: 1.25rem;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0d1117;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #30363d;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #484f58;
+}
+
+/* Pulse animation for live data */
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Trading buttons */
+.trade-btn {
+    width: 100%;
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+/* Signal log styling */
+#signal-log .signal-item {
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+#signal-log .signal-time {
+    color: #8b949e;
+    font-size: 0.8em;
+}
+
+#signal-log .signal-text {
+    font-weight: 500;
+}
+
+/* Price change indicators */
+.price-up {
+    color: #3fb950 !important;
+}
+
+.price-down {
+    color: #f85149 !important;
+}
+
+.price-neutral {
+    color: #8b949e !important;
+}

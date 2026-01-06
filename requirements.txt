@@ -1,0 +1,10 @@
+ccxt==4.2.25
+pandas==2.1.4
+loguru==0.7.2
+pyyaml==6.0.1
+python-dotenv==1.0.0
+requests==2.31.0
+numpy==1.26.2
+flask==2.3.3
+flask-socketio==5.3.6
+eventlet==0.33.3
